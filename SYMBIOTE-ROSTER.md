@@ -64,6 +64,8 @@ Leo-Console's [ecosystem definition](https://github.com/cosmosambassador/Leo-Con
 
 No `agents_530` file was found in the repositories searched.
 
+A collaborator brief for verifying live versus text-only agents in the 530 roster, added on this profile repo, is [PLUG-IN-AUDIT.md](./PLUG-IN-AUDIT.md).
+
 ---
 
 ## Conflicts and spelling variants
