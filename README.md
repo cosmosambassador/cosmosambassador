@@ -59,6 +59,8 @@ The wider TJ Morris / Cosmos Ambassador ecosystem includes books, broadcasts, re
 
 # Complete Public Repository Directory
 
+➡️ **[Live Repository Index](./REPO-INDEX.md)** — every repository (public and private), grouped by archive lane with last-updated dates and stale flags. Regenerated automatically; this older hand-written directory is kept below as-is.
+
 **39 public repositories are listed below.** This is the complete public account inventory found on July 7, 2026. Private repositories are intentionally not listed on this public page.
 
 ## ACO, Public Communications, Press, and Brand Infrastructure
