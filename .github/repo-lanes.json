@@ -1,0 +1,50 @@
+{
+  "_comment": "Lane rules for REPO-INDEX.md. Edit this file; scripts/build-repo-index.py reads it on every run. Precedence: 1) overrides (exact repo name), 2) rules in lane order (first lane whose name_regex matches the repo name, or whose description_regex matches the description, wins), 3) otherwise the repo goes to the 'unsorted' section. Regexes are case-insensitive.",
+  "owner": "cosmosambassador",
+  "stale_days": 60,
+  "unsorted_label": "Unsorted / needs a lane",
+  "private_repos": {
+    "_comment": "The profile repo is public, so private repo names are visible to everyone. Set show_description to false to hide private repos' descriptions, or show to false to leave private repos out of the index entirely.",
+    "show": true,
+    "show_description": true
+  },
+  "lanes": [
+    {"name": "ACIR", "blurb": "Assured Confidential Investigative Reports: investigation-related repositories.", "name_regex": ["acir"]},
+    {"name": "ACO", "blurb": "American Communications Online: public communications, press, brand, and web infrastructure.", "name_regex": ["^aco", "americancommunications", "aco\\.us$", "^brand-accounts$", "^theresajmorris\\.com$"]},
+    {"name": "Aeonic Codex", "blurb": "Codex, lineage, law, provenance, and history repositories.", "name_regex": ["codex", "aeon"]},
+    {"name": "Vivarium Village", "blurb": "Home, family, culture, and growth.", "name_regex": ["vivarium"]},
+    {"name": "JET Services", "blurb": "JET services, AI agents, symbiotes, and development.", "name_regex": ["^jet", "[-_ ]jet[-_ ]", "^aisi", "^ai-$"]},
+    {"name": "Lucen", "blurb": "Lucen repositories.", "name_regex": ["^lucen"]},
+    {"name": "Leo / continuity layer", "blurb": "Leo, Aletheon continuity watch, and the continuity layer.", "name_regex": ["^leo"]}
+  ],
+  "overrides": {
+    "_comment": "Existing placements taken from the profile README's 'Complete Public Repository Directory' (July 7, 2026): its ACO group -> ACO; its 'JET, AI, Agents, Symbiotes, and Development' group -> JET Services; its 'Codex, Consciousness, Research, and Frameworks' group -> Aeonic Codex; its 'ACIR and Investigation-Related' group -> ACIR. Its 'Books, Writing, Blogs' and 'Websites, GitHub Learning' groups have no matching lane, so those repos are left unsorted.",
+    "ACO": "ACO",
+    "ACO-AGENT-AI": "ACO",
+    "ACO-Club": "ACO",
+    "ACO-Press-Club": "ACO",
+    "americancommunicationsonline.github.io": "ACO",
+    "brand-accounts": "ACO",
+    "theresajmorris.com": "ACO",
+    "Agents-MyChatGPT": "JET Services",
+    "AI-ET-Beings": "JET Services",
+    "AI-Symbiote": "JET Services",
+    "AISI": "JET Services",
+    "ATLAS-AI": "JET Services",
+    "chatbot-aggregator": "JET Services",
+    "JET-VOICE-M4A": "JET Services",
+    "JETservices": "JET Services",
+    "MyChatGPT-AI-": "JET Services",
+    "Syntheon": "JET Services",
+    "A-guide": "Aeonic Codex",
+    "AEONIX-CODEX": "Aeonic Codex",
+    "cosmos-codex": "Aeonic Codex",
+    "GaiaNetCodex": "Aeonic Codex",
+    "GaiaNetCodex-": "Aeonic Codex",
+    "q": "Aeonic Codex",
+    "Science-Has-Soul": "Aeonic Codex",
+    "-TJ-Morris-Show-ACIR": "ACIR",
+    "github.com-TheresaJMorris-ACIR-Toolkit": "ACIR",
+    "ToolKit-1": "ACIR"
+  }
+}
