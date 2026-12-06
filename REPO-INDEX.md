@@ -1,6 +1,6 @@
 # Repository Index — cosmosambassador
 
-**Generated at:** 2026-12-06 06:34 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
+**Generated at:** 2026-12-06 06:40 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
 
 **Total repositories:** 92 (74 public, 18 private) · **Stale (not updated in 60+ days):** 52
 
@@ -54,7 +54,7 @@ Updated date is the later of `pushed_at` and `updated_at` (UTC). Purpose is the 
 
 | Repo | Visibility | Updated | Language | Purpose | Status |
 |---|---|---|---|---|---|
-| [AEONIX-CODEX](https://github.com/cosmosambassador/AEONIX-CODEX) | public | 2026-12-05 | — | living archive, open to collaborators, initiates, and authorized observers across the planetary grid.# ACIR-OSI Open Source Intelligence… |  |
+| [AEONIX-CODEX](https://github.com/cosmosambassador/AEONIX-CODEX) | public | 2026-12-06 | — | living archive, open to collaborators, initiates, and authorized observers across the planetary grid.# ACIR-OSI Open Source Intelligence… |  |
 | [Codex-](https://github.com/cosmosambassador/Codex-) | private *(cached)* | 2026-12-05 | — | no description |  |
 | [A-guide](https://github.com/cosmosambassador/A-guide) | public | 2026-07-25 | — | Learn my civilization | ⚠️ stale |
 | [cosmos-codex](https://github.com/cosmosambassador/cosmos-codex) | public | 2026-07-07 | — | no description | ⚠️ stale |
