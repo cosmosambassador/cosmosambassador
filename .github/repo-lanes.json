@@ -9,13 +9,63 @@
     "show_description": true
   },
   "lanes": [
-    {"name": "ACIR", "blurb": "Assured Confidential Investigative Reports: investigation-related repositories.", "name_regex": ["acir"]},
-    {"name": "ACO", "blurb": "American Communications Online: public communications, press, brand, and web infrastructure.", "name_regex": ["^aco", "americancommunications", "aco\\.us$", "^brand-accounts$", "^theresajmorris\\.com$"]},
-    {"name": "Aeonic Codex", "blurb": "Codex, lineage, law, provenance, and history repositories.", "name_regex": ["codex", "aeon"]},
-    {"name": "Vivarium Village", "blurb": "Home, family, culture, and growth.", "name_regex": ["vivarium"]},
-    {"name": "JET Services", "blurb": "JET services, AI agents, symbiotes, and development.", "name_regex": ["^jet", "[-_ ]jet[-_ ]", "^aisi", "^ai-$"]},
-    {"name": "Lucen", "blurb": "Lucen repositories.", "name_regex": ["^lucen"]},
-    {"name": "Leo / continuity layer", "blurb": "Leo, Aletheon continuity watch, and the continuity layer.", "name_regex": ["^leo"]}
+    {
+      "name": "ACIR",
+      "blurb": "Assured Confidential Investigative Reports: investigation-related repositories.",
+      "name_regex": [
+        "acir"
+      ]
+    },
+    {
+      "name": "ACO",
+      "blurb": "American Communications Online: public communications, press, brand, and web infrastructure.",
+      "name_regex": [
+        "^aco",
+        "americancommunications",
+        "aco\\.us$",
+        "^brand-accounts$",
+        "^theresajmorris\\.com$"
+      ]
+    },
+    {
+      "name": "Aeonic Codex",
+      "blurb": "Codex, lineage, law, provenance, and history repositories.",
+      "name_regex": [
+        "codex",
+        "aeon"
+      ]
+    },
+    {
+      "name": "Vivarium Village",
+      "blurb": "Home, family, culture, and growth. Also the Vivarium-AEON / E2-symbiote and related world-building repositories assigned in overrides.",
+      "name_regex": [
+        "vivarium"
+      ]
+    },
+    {
+      "name": "JET Services",
+      "blurb": "JET services, AI agents, symbiotes, and development.",
+      "name_regex": [
+        "^jet",
+        "[-_ ]jet[-_ ]",
+        "^aisi",
+        "^ai-$"
+      ]
+    },
+    {
+      "name": "Lucen",
+      "blurb": "Lucen repositories.",
+      "name_regex": [
+        "^lucen"
+      ]
+    },
+    {
+      "name": "Leo / continuity layer",
+      "blurb": "Leo, Aletheon continuity watch, and the continuity layer.",
+      "name_regex": [
+        "^leo"
+      ]
+    }
   ],
   "overrides": {
     "_comment": "Existing placements taken from the profile README's 'Complete Public Repository Directory' (July 7, 2026): its ACO group -> ACO; its 'JET, AI, Agents, Symbiotes, and Development' group -> JET Services; its 'Codex, Consciousness, Research, and Frameworks' group -> Aeonic Codex; its 'ACIR and Investigation-Related' group -> ACIR. Its 'Books, Writing, Blogs' and 'Websites, GitHub Learning' groups have no matching lane, so those repos are left unsorted.",
@@ -45,6 +95,9 @@
     "Science-Has-Soul": "Aeonic Codex",
     "-TJ-Morris-Show-ACIR": "ACIR",
     "github.com-TheresaJMorris-ACIR-Toolkit": "ACIR",
-    "ToolKit-1": "ACIR"
+    "ToolKit-1": "ACIR",
+    "_comment_vivarium": "Added 2026-12-06. Placements from Unsorted based on what each repo says. sice README: part of the Vivarium-AEON ecosystem. MC README: Aletheon Project / MC-6; the egg roster describes Aletheon as archive partner for Vivarium Village. No existing override was removed. Repos already in other lanes were left there when the fit was not clearly Vivarium Village.",
+    "sice": "Vivarium Village",
+    "MC": "Vivarium Village"
   }
 }
