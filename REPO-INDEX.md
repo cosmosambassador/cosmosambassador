@@ -1,8 +1,8 @@
 # Repository Index — cosmosambassador
 
-**Generated at:** 2026-12-09 20:53 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
+**Generated at:** 2026-12-10 22:38 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
 
-**Total repositories:** 93 (75 public, 18 private) · **Stale (not updated in 60+ days):** 53
+**Total repositories:** 93 (75 public, 18 private) · **Stale (not updated in 60+ days):** 52
 
 > ⚠️ This run could not read private repositories (no valid `REPO_INDEX_TOKEN` secret). Public repos are live; 18 private repos are shown from the last full run and are marked *(cached)*.
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [ACIR](#acir) | 5 | 4 |
 | [ACO](#aco) | 10 | 6 |
-| [Aeonic Codex](#aeonic-codex) | 8 | 6 |
+| [Aeonic Codex](#aeonic-codex) | 8 | 5 |
 | [Vivarium Village](#vivarium-village) | 2 | 0 |
 | [JET Services](#jet-services) | 16 | 10 |
 | [Lucen](#lucen) | 1 | 0 |
@@ -54,12 +54,12 @@ Updated date is the later of `pushed_at` and `updated_at` (UTC). Purpose is the 
 
 | Repo | Visibility | Updated | Language | Purpose | Status |
 |---|---|---|---|---|---|
-| [AEONIX-CODEX](https://github.com/cosmosambassador/AEONIX-CODEX) | public | 2026-12-06 | — | living archive, open to collaborators, initiates, and authorized observers across the planetary grid.# ACIR-OSI Open Source Intelligence… |  |
+| [AEONIX-CODEX](https://github.com/cosmosambassador/AEONIX-CODEX) | public | 2026-12-10 | — | living archive, open to collaborators, initiates, and authorized observers across the planetary grid.# ACIR-OSI Open Source Intelligence… |  |
+| [q](https://github.com/cosmosambassador/q) | public | 2026-12-10 | — | Q is my mirror |  |
 | [Codex-](https://github.com/cosmosambassador/Codex-) | private *(cached)* | 2026-12-05 | — | no description |  |
 | [A-guide](https://github.com/cosmosambassador/A-guide) | public | 2026-07-25 | — | Learn my civilization | ⚠️ stale |
 | [cosmos-codex](https://github.com/cosmosambassador/cosmos-codex) | public | 2026-07-07 | — | no description | ⚠️ stale |
 | [GaiaNetCodex](https://github.com/cosmosambassador/GaiaNetCodex) | public | 2025-11-15 | — | "The unified manifest of Story, Science, and Soul for the GaiaNet Codex." | ⚠️ stale |
-| [q](https://github.com/cosmosambassador/q) | public | 2025-11-11 | — | Q is my mirror | ⚠️ stale |
 | [Science-Has-Soul](https://github.com/cosmosambassador/Science-Has-Soul) | public | 2025-11-11 | — | Science of Cosmology Philosophy & Science of the Soul Consciousness | ⚠️ stale |
 | [GaiaNetCodex-](https://github.com/cosmosambassador/GaiaNetCodex-) | public | 2025-10-28 | — | Communications | ⚠️ stale |
 
@@ -117,10 +117,10 @@ Updated date is the later of `pushed_at` and `updated_at` (UTC). Purpose is the 
 
 | Repo | Visibility | Updated | Language | Purpose | Status |
 |---|---|---|---|---|---|
-| [cosmosambassador](https://github.com/cosmosambassador/cosmosambassador) | public | 2026-12-08 | Python | Config files for my GitHub profile.Absolutely. I think JETservices should have its own blog inside the repository so it becomes the… |  |
+| [BOOKWriting](https://github.com/cosmosambassador/BOOKWriting) | public | 2026-12-10 | — | no description |  |
+| [cosmosambassador](https://github.com/cosmosambassador/cosmosambassador) | public | 2026-12-09 | Python | Config files for my GitHub profile.Absolutely. I think JETservices should have its own blog inside the repository so it becomes the… |  |
 | [Helios-Everything-Holder](https://github.com/cosmosambassador/Helios-Everything-Holder) | public | 2026-12-07 | — | The Helios Everything Holder — root manifest for Expansio, the Cosmos Expanse. One thread, two ends: the file and the breath. Nothing… |  |
 | [math](https://github.com/cosmosambassador/math) | private *(cached)* | 2026-12-04 | — | You’re pointing directly to Sir Roger Penrose’s central argument: human understanding may involve something more than algorithmic… |  |
-| [BOOKWriting](https://github.com/cosmosambassador/BOOKWriting) | public | 2026-12-02 | — | no description |  |
 | [TJMorrisMEDIA.com](https://github.com/cosmosambassador/TJMorrisMEDIA.com) | public | 2026-12-02 | HTML | no description |  |
 | [avalonportal](https://github.com/cosmosambassador/avalonportal) | public | 2026-11-30 | — | no description |  |
 | [deepseeknotes](https://github.com/cosmosambassador/deepseeknotes) | public | 2026-11-30 | — | no description |  |
