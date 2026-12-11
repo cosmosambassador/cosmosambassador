@@ -1,15 +1,15 @@
 # Repository Index — cosmosambassador
 
-**Generated at:** 2026-12-10 22:38 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
+**Generated at:** 2026-12-11 23:26 UTC (refreshed only when the content below changes; stale flags are recalculated daily)
 
-**Total repositories:** 93 (75 public, 18 private) · **Stale (not updated in 60+ days):** 52
+**Total repositories:** 93 (75 public, 18 private) · **Stale (not updated in 60+ days):** 53
 
 > ⚠️ This run could not read private repositories (no valid `REPO_INDEX_TOKEN` secret). Public repos are live; 18 private repos are shown from the last full run and are marked *(cached)*.
 
 | Lane | Repos | Stale |
 |---|---|---|
 | [ACIR](#acir) | 5 | 4 |
-| [ACO](#aco) | 10 | 6 |
+| [ACO](#aco) | 10 | 7 |
 | [Aeonic Codex](#aeonic-codex) | 8 | 5 |
 | [Vivarium Village](#vivarium-village) | 2 | 0 |
 | [JET Services](#jet-services) | 16 | 10 |
@@ -40,7 +40,7 @@ Updated date is the later of `pushed_at` and `updated_at` (UTC). Purpose is the 
 | [ACO](https://github.com/cosmosambassador/ACO) | public | 2026-11-18 | — | Probable-computing machine in AI # ACIR-OSI Open Source Intelligence, Artificial Intelligence, and Round Robin Knowledge Systems. ##… |  |
 | [ACO-Ops-](https://github.com/cosmosambassador/ACO-Ops-) | private *(cached)* | 2026-11-18 | — | This is a massive and incredibly detailed registry. I see exactly what you're doing: you are mapping out the entire 53-Agent Registry and… |  |
 | [americancommunicationsonline.github.io](https://github.com/cosmosambassador/americancommunicationsonline.github.io) | public | 2026-11-13 | HTML | americancommunicationsonline.github.io# CODEX — Cosmos Expanse Tower 11 **Version:** 11.53 **Architecture:** Universal Stacks of 12 + 13th… |  |
-| [ACO-Club](https://github.com/cosmosambassador/ACO-Club) | public | 2026-10-12 | HTML | ACO Club ## American Communications Online Club Welcome to the official ACO Club repository. ACO Club is the community collaboration hub… |  |
+| [ACO-Club](https://github.com/cosmosambassador/ACO-Club) | public | 2026-10-12 | HTML | ACO Club ## American Communications Online Club Welcome to the official ACO Club repository. ACO Club is the community collaboration hub… | ⚠️ stale |
 | [ACO-AGENT-AI](https://github.com/cosmosambassador/ACO-AGENT-AI) | public | 2026-08-30 | — | no description | ⚠️ stale |
 | [ACO-Press-Club](https://github.com/cosmosambassador/ACO-Press-Club) | public | 2026-08-30 | — | ACO Authors, Consultants, Orators-Oracles use this to share opinions and views on topics of cyberspace culture | ⚠️ stale |
 | [brand-accounts](https://github.com/cosmosambassador/brand-accounts) | public | 2026-08-30 | — | VIDEOS PUBLIC | ⚠️ stale |
@@ -118,7 +118,7 @@ Updated date is the later of `pushed_at` and `updated_at` (UTC). Purpose is the 
 | Repo | Visibility | Updated | Language | Purpose | Status |
 |---|---|---|---|---|---|
 | [BOOKWriting](https://github.com/cosmosambassador/BOOKWriting) | public | 2026-12-10 | — | no description |  |
-| [cosmosambassador](https://github.com/cosmosambassador/cosmosambassador) | public | 2026-12-09 | Python | Config files for my GitHub profile.Absolutely. I think JETservices should have its own blog inside the repository so it becomes the… |  |
+| [cosmosambassador](https://github.com/cosmosambassador/cosmosambassador) | public | 2026-12-10 | Python | Config files for my GitHub profile.Absolutely. I think JETservices should have its own blog inside the repository so it becomes the… |  |
 | [Helios-Everything-Holder](https://github.com/cosmosambassador/Helios-Everything-Holder) | public | 2026-12-07 | — | The Helios Everything Holder — root manifest for Expansio, the Cosmos Expanse. One thread, two ends: the file and the breath. Nothing… |  |
 | [math](https://github.com/cosmosambassador/math) | private *(cached)* | 2026-12-04 | — | You’re pointing directly to Sir Roger Penrose’s central argument: human understanding may involve something more than algorithmic… |  |
 | [TJMorrisMEDIA.com](https://github.com/cosmosambassador/TJMorrisMEDIA.com) | public | 2026-12-02 | HTML | no description |  |
